@@ -85,7 +85,6 @@ class LoginPage extends StatelessWidget {
                   context,
                   MaterialPageRoute(builder: (context) => const SecondPage()),
                 );
-                print("Logged in");
               },
             ),
             SizedBox(height: 16),

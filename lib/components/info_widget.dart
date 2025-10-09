@@ -6,6 +6,7 @@ class InfoItem extends StatelessWidget {
   final Color iconColor;
   final double iconSize;
   final TextStyle? textStyle;
+  final double gap;
 
   const InfoItem({
     super.key,
@@ -14,18 +15,19 @@ class InfoItem extends StatelessWidget {
     this.iconColor = Colors.yellow,
     this.iconSize = 20,
     this.textStyle,
+    this.gap = 6,
   });
 
   @override
   Widget build(BuildContext context) {
     return Row(
       children: [
-        Icon(icon , color: iconColor, size: iconSize,),
-        SizedBox(width: 6,),
+        Icon(icon, color: iconColor, size: iconSize),
+        SizedBox(width: gap,),
         Text(
-          text, style: textStyle ?? TextStyle(fontSize: 16,color: Colors.white),
-        )
-        
+          text,
+          style: textStyle ?? TextStyle(fontSize: 16, color: Colors.white),
+        ),
       ],
     );
   }

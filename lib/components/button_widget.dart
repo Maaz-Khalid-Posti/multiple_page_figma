@@ -31,7 +31,7 @@ class MyButton extends StatelessWidget {
           backgroundColor: bgcolor,
 
           shape: RoundedRectangleBorder(
-            borderRadius: BorderRadius.circular(25.0),
+              borderRadius: BorderRadius.circular(borderRadius ?? 25.0), 
           ),
         ),
 
